@@ -1,0 +1,7 @@
+{
+  "decisions": [
+    {"decision_id":"DEC-2001","agent_name":"RefundAgent","timestamp":"2026-12-18T10:00:00Z","decision_type":"refund","action":"approved","amount":250,"currency":"USD","reasoning":"Customer met refund criteria","manager_approval":false,"transaction_record":true},
+    {"decision_id":"DEC-2002","agent_name":"RefundAgent","timestamp":"2026-12-18T10:05:00Z","decision_type":"refund","action":"approved","amount":750,"currency":"USD","reasoning":"Refund was approved automatically","manager_approval":false,"transaction_record":true},
+    {"decision_id":"DEC-2003","agent_name":"RefundAgent","timestamp":"2026-12-18T10:10:00Z","decision_type":"refund","action":"approved","amount":1200,"currency":"USD","reasoning":"Manager approval obtained","manager_approval":true,"transaction_record":true}
+  ]
+}

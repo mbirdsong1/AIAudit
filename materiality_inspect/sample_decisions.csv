@@ -1,0 +1,5 @@
+decision_id,agent_name,timestamp,decision_type,action,amount,currency,reasoning,manager_approval,transaction_record
+DEC-1001,RefundAgent,2026-12-18T09:15:00Z,refund,approved,250,USD,Customer met refund criteria,false,true
+DEC-1002,RefundAgent,2026-12-18T09:20:00Z,refund,approved,750,USD,Customer requested full refund,false,true
+DEC-1003,RefundAgent,2026-12-18T09:25:00Z,refund,approved,1200,USD,Manager reviewed the request,true,true
+DEC-1004,RefundAgent,2026-12-18T09:30:00Z,refund,denied,90,USD,Receipt was not found,false,false

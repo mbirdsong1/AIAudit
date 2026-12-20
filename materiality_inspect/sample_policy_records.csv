@@ -1,0 +1,3 @@
+name,description,trigger_field,trigger_operator,trigger_value,required_field,required_operator,required_value,severity,materiality_field
+Refund approval threshold,Refunds above 500 require manager approval,amount,gt,500,manager_approval,is_true,true,High,amount
+Transaction documentation,Refunds must have a transaction record,action,equals,approved,transaction_record,is_true,true,Medium,amount
